@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sant Frank — Öppen stad</title>
+  <style>
+    :html, body { margin: 0; height: 100%; overflow: hidden; background: #87b8d8; font-family: system-ui, sans-serif; }
+    #game { position: fixed; inset: 0; }
+    #hud { position: fixed; inset: 0; pointer-events: none; color: white; text-shadow: 0 2px 3px #000; }
+    #top { position: absolute; left: 18px; top: 16px; }
+    #area { font-size: 22px; font-weight: 800; }
+    #money { color: #7df0a1; font-size: 17px; margin-top: 5px; }
+    #minimap { position: absolute; right: 18px; top: 18px; width: 220px; height: 220px; border: 3px solid white; border-radius: 50%; background: #26333d; overflow: hidden; box-shadow: 0 4px 15px #0008; }
+    #minimapCanvas { width: 100%; height: 100%; }
+    #mission { position: absolute; left: 18px; bottom: 40px; max-width: 360px; background: #10151bd9; border-left: 4px solid #f0bd45; border-radius: 4px; padding: 12px 14px; }
+    #missionTitle { color: #f0bd45; font-weight: 800; }
+    #health { position: absolute; right: 18px; bottom: 18px; width: 220px; height: 12px; background: #3b2020; border: 2px solid white; }
+    #healthFill { width: 100%; height: 100%; background: #7de38c; }
+    #prompt { position: absolute; left: 50%; bottom: 18%; transform: translateX(-50%); background: #111b; border-radius: 5px; padding: 9px 13px; display: none; }
+    #start { position: fixed; inset: 0; display: grid; place-items: center; background: linear-gradient(135deg,#172734,#49697a); color: white; z-index: 10; }
+    #startCard { text-align: center; }
+    #start h1 { font-size: 72px; margin: 0; letter-spacing: 4px; }
+    #start button { font-size: 18px; font-weight: 800; padding: 13px 32px; border: 0; border-radius: 5px; background: #f0bd45; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="start">
+    <div id="startCard">
+      <h1>SANT FRANK</h1>
+      <p>Utforska en stor öppen stad</p>
+      <button id="play">Börja spela</button>
+    </div>
+  </div>
+  <div id="hud">
+    <div id="top"><div id="area">Centro</div><div id="money">$ 2 500</div></div>
+    <div id="minimap"><canvas id="minimapCanvas" width="220" height="220"></canvas></div>
+    <div id="mission"><div id="missionTitle">Nya vägar</div><div id="missionText">Utforska Sant Frank och gå till den gula markeringen.</div></div>
+    <div id="health"><div id="healthFill"></div></div>
+    <div id="prompt"></div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
