@@ -1,6 +1,6 @@
 # Sant Frank
 
-En originell, webbaserad 3D-actionprototyp i en stor öppen stad.
+Webbaserad 3D-prototyp i en stor öppen stad.
 
 ## Starta
 
@@ -8,28 +8,26 @@ En originell, webbaserad 3D-actionprototyp i en stor öppen stad.
 python3 -m http.server 8080
 ```
 
-Öppna sedan <http://localhost:8080>.
+Öppna <http://localhost:8080>.
 
 ## Kontroller
 
-- **WASD**: gå
-- **Vänster musknapp + musrörelse**: sväng kameran
-- **Shift**: springa
-- **E**: (kommer till spelmekaniken)
-- **R**: (kommer till vapensystemet)
+- **WASD** — gå eller kör bil
+- **Mus + vänster musknapp** — sväng kameran
+- **Skift** — springa
+- **E** — gå in i eller ur bil
+- **Vänster musknapp** — skjuta
+- **R** — ladda om
+- **Esc** — frigör muspekaren
 
-## Kartans status
+## Funktioner
 
-Den första versionen innehåller en 520 × 520 meter stor stad med:
+- 520 × 520 meter stor stad med gatunät, park, hamn och byggnader
+- tredjepersonskontroller och minikarta
+- fyra körbara bilar och enkel trafik
+- fyra fiender med hälsa som kan besegras
+- efterlysningsnivå stiger när du skjuter
+- ammunition, hälsa och pengar
+- uppdragsmarkör och UI
 
-- 7 × 7-centrerat gatunät
-- park och träd
-- bostads- och affärskvarter
-- hamn och brygga
-- rörlig tredjepersonskamera
-- minikarta
-- gula uppdragsmarkörer
-
-## Tekniskt
-
-Three.js laddas via CDN. Projektet behöver ingen lokal byggprocess.
+Vissa delar är prototypförenklingar: fiendernas AI och polisjakt är inte färdig, och byggnaderna är dekorativa och inte enterbara ännu.
